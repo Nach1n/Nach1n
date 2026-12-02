@@ -22,4 +22,5 @@ I've developed using tools like Django, Python, SQl databases (PostgreSQL), and 
 ---
 - 🌱 Learning at http://ec2-3-142-247-54.us-east-2.compute.amazonaws.com
 - 💭 l.ancavilpino@icloud.com
+- Random things<3 https://soundcloud.com/luchitoskt
 
